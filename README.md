@@ -1,6 +1,6 @@
 # US Travel Story 🗺️✨
 
-**Live site:** https://reby0318.github.io/us-travel-story/
+**Live site:** https://roamfolio.github.io/us-travel-story/
 
 Turn the US states you've visited into an aesthetic **Instagram Story** (1080 × 1920 px, 9:16).
 20 ready-made designs: a new **Sticker Atlas** with hand-drawn state stickers, a Travel Wrapped summary, a dark luxury collection, a profession collection (doctor, physician, CEO, teacher, PM, compiler engineer, stylist), a vinyl album, an MBA slide and a developer dashboard.
@@ -11,7 +11,7 @@ Turn the US states you've visited into an aesthetic **Instagram Story** (1080 ×
 
 ## ✨ No code? Use the online maker
 
-### 👉 **[reby0318.github.io/us-travel-story](https://reby0318.github.io/us-travel-story/)**
+### 👉 **[roamfolio.github.io/us-travel-story](https://roamfolio.github.io/us-travel-story/)**
 
 It works like a survey, on your phone or laptop:
 
